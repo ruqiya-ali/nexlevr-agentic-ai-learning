@@ -1,0 +1,21 @@
+
+1. USER QUESTION: When is the Yoga Flow class?
+2. AI ASKED FOR TOOL: get_class_time with input {'class_name': 'Yoga Flow'}
+3. MY PYTHON CODE RAN THE FUNCTION. RESULT: {'found': True, 'class_name': 'yoga flow', 'day': 'Monday', 'time': '6:00 PM', 'trainer': 'Sara'}
+4. RESULT SENT BACK TO THE AI
+5. FINAL ANSWER: The Yoga Flow class is on Monday at 6:00 PM with Sara.
+
+1. USER QUESTION: Who teaches strength basics?
+2. AI ASKED FOR TOOL: get_class_time with input {'class_name': 'strength basics'}
+3. MY PYTHON CODE RAN THE FUNCTION. RESULT: {'found': True, 'class_name': 'strength basics', 'day': 'Wednesday', 'time': '5:30 PM', 'trainer': 'Ali'}
+4. RESULT SENT BACK TO THE AI
+5. FINAL ANSWER: Strength basics is taught by Ali.
+
+1. USER QUESTION: What time is the Pilates class?
+2. AI ASKED FOR TOOL: get_class_time with input {'class_name': 'Pilates'}
+3. MY PYTHON CODE RAN THE FUNCTION. RESULT: {'found': False, 'class_name': 'pilates'}
+4. RESULT SENT BACK TO THE AI
+5. FINAL ANSWER: I couldn't find a "Pilates" class in the schedule. Would you like me to check for a different class?
+
+1. USER QUESTION: Hello, how are you?
+2. AI DID NOT NEED THE TOOL. ANSWER: Hello! I'm doing well, thank you. How can I help you today?
