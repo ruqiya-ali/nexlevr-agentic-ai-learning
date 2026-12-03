@@ -31,9 +31,12 @@ I tested each feed on its own first, then ran all five together. All five feeds 
 
 ## Files
 
-- `task02_daily_digest.ipynb`: the notebook
-- `sample_digest.md`: output from one run
-- `screenshots/`: screenshots of the runs
+## Files
+- `task02_daily_digest.ipynb` : the notebook
+- `sample_digest.md` : output from one run
+- `colab-secrets-setup.png` : screenshot showing `GEMINI_API_KEY` configured in Google Colab Secrets
+- `daily-fitness-digest-output.png` : screenshot of the combined digest output
+- `single-feed-digest-output.png` : screenshot from testing a single RSS feed
 
 ## Limitations
 
