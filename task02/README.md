@@ -29,7 +29,6 @@ I tested each feed on its own first, then ran all five together. All five feeds 
 2. Add your Gemini API key to Colab Secrets as `GEMINI_API_KEY`.
 3. Run the cells in order. The digest runs on demand when you press Run; nothing is scheduled.
 
-## Files
 
 ## Files
 - `task02_daily_digest.ipynb` : the notebook
